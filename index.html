@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ht">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEDOO&SON – Parfen pou Gason & Fi</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f4f4;
+        }
+
+        header {
+            background: #111;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            max-height: 200px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .price {
+            font-weight: bold;
+            margin: 10px 0;
+            color: #000;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 15px;
+            background: #000;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background: #444;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #111;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>MEDOO&SON</h1>
+    <p>Parfen Original pou Gason & Fi</p>
+</header>
+
+<div class="container">
+    <h2>Pwodwi nou yo</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300x200" alt="Parfen Gason">
+            <h3>Parfen Gason</h3>
+            <p class="price">RD$ 2,500</p>
+            <a class="btn" href="https://wa.me/18090000000">Achte sou WhatsApp</a>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300x200" alt="Parfen Fi">
+            <h3>Parfen Fi</h3>
+            <p class="price">RD$ 2,300</p>
+            <a class="btn" href="https://wa.me/18090000000">Achte sou WhatsApp</a>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300x200" alt="Parfen Mix">
+            <h3>Parfen Mix</h3>
+            <p class="price">RD$ 2,700</p>
+            <a class="btn" href="https://wa.me/18090000000">Achte sou WhatsApp</a>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 MEDOO&SON – Tout dwa rezève</p>
+</footer>
+
+</body>
+  </html>
